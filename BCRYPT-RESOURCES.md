@@ -1,0 +1,2 @@
+- https://heynode.com/blog/2020-04/salt-and-hash-passwords-bcrypt/
+- https://github.com/kelektiv/node.bcrypt.js
