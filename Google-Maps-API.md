@@ -2,7 +2,7 @@
 
 ## Rendering Map using React
 
-Requirements:
+#### Requirements:
 - [ ] Create or Login to your Google Cloud Account
 - [ ] Create a new project inside the Google Cloud Dashboard
 - [ ] Once created, enable Geocoding API, Maps Javascript API, and Places API
@@ -22,7 +22,6 @@ Requirements:
 - `npm install use-places-autocomplete`
 
 ***
-
 
 ## Boiler Plate Code
 #### App.js
@@ -80,4 +79,20 @@ export default function Map() {
 }
 ```
 **NOTE**: Create a CSS file for the Map component where you will need to give it a height and width for it to display.
+
+
+***
+
+## Creating a Search Box With Autocomplete/Suggestions
+
+***
+References:
+
+- https://www.npmjs.com/package/@react-google-maps/api
+- https://www.npmjs.com/package/use-places-autocomplete
+- https://www.npmjs.com/package/react-cool-onclickoutside
+- https://developers.google.com/maps/documentation/javascript
+- https://developers.google.com/maps/documentation/geocoding
+- https://developers.google.com/maps/documentation/javascript/places
+
 
