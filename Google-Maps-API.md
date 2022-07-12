@@ -83,7 +83,7 @@ export default function Map() {
 
 ***
 
-## Creating a Search Box With Autocomplete/Suggestions
+## Creating a Search Box With Autocomplete/Suggestions (IN PROGRESS...)
 
 ***
 References:
