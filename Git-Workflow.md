@@ -1,9 +1,8 @@
 ## Git Workflow Practices
-### Feature Branches
 
 Ocasionally ONLY do `git fetch` in case of any changes that have been made in the `main` branch.
 
-### Example Git Workflow
+### Example Git Workflow (FEATURE BRANCHES)
 
 When working on a feature, create a new branch
 - `git checkout -b branch-name main`
